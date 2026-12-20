@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>Ext4 读写台</string>
+	<key>CFBundleExecutable</key>
+	<string>Ext4Console</string>
+	<key>CFBundleIconFile</key>
+	<string>Ext4</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.intel.ext4console</string>
+	<key>CFBundleName</key>
+	<string>Ext4 读写台</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.2.1</string>
+	<key>CFBundleVersion</key>
+	<string>7</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.6</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>
