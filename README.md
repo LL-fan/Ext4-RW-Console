@@ -14,9 +14,9 @@
 
 ## 下载与安装
 
-从 [Releases](https://github.com/LL-fan/Ext4-RW-Console/releases/latest) 下载 `Ext4-RW-Console-3.2.1-macOS-x86_64.zip`，用访达双击解压（或 `ditto -x -k 压缩包 目标目录`），再把 `Ext4 读写台.app` 拖入 `/Applications` 即可。
+从 [Releases](https://github.com/LL-fan/Ext4-RW-Console/releases/latest) 下载 `Ext4-RW-Console-3.2.1-macOS-x86_64.dmg`，双击打开后把 `Ext4 读写台.app` 拖入 `/Applications` 即可。
 
-> 请不要用 Info-ZIP 命令行 `unzip` 解压：它会把 `._*` AppleDouble 文件写进 App，破坏代码签名。
+DMG 内含 Applications 链接、`使用说明.md` 与「首次打开必读.txt」。本应用为 ad-hoc 签名、未做 Apple 公证，首次打开若被 Gatekeeper 拦截，请到「系统设置 → 隐私与安全性」点「仍要打开」，或对 App 右键 → 打开。
 
 首次挂载 LVM 需要 **macFUSE 5.5.0**：App 内已内嵌已校验的安装镜像，界面会给出安装入口；安装后在「系统设置 → 通用 → 登录项与扩展 → 按类别 → 文件系统扩展」中启用 **macFUSE** 与 **macFUSE (local)**（并保持 Ext4 File System 开启）。详细步骤见使用说明。
 
